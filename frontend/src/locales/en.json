@@ -1,0 +1,199 @@
+{
+  "app": {
+    "title": "Kids Trainer",
+    "tagline": "Child development 0-8 years"
+  },
+  "nav": {
+    "home": "Home",
+    "programs": "Programs",
+    "exercises": "Exercises",
+    "progress": "Progress",
+    "checklists": "Checklists",
+    "articles": "Articles",
+    "achievements": "Achievements",
+    "child": "Children",
+    "settings": "Settings",
+    "admin": "Admin Panel",
+    "plans": "Plans"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "confirmPassword": "Confirm password",
+    "loginTitle": "Login to account",
+    "registerTitle": "Create account",
+    "noAccount": "No account?",
+    "haveAccount": "Already have an account?"
+  },
+  "child": {
+    "title": "Child Profile",
+    "name": "Child name",
+    "birthDate": "Birth date",
+    "ageGroup": "Age group",
+    "create": "Create profile",
+    "update": "Update",
+    "noChild": "You don't have a child profile yet"
+  },
+  "children": {
+    "title": "My Children",
+    "addChild": "Add child",
+    "editChild": "Edit child",
+    "switchChild": "Switch child",
+    "manage": "Manage children",
+    "active": "Active",
+    "setActive": "Set active",
+    "noChildren": "You don't have any children yet. Add your first!",
+    "maxReached": "Maximum 5 children per account",
+    "deleteConfirm": "Delete child?",
+    "deleteConfirmText": "Are you sure you want to delete {name}? All progress data will be lost.",
+    "avatarEmoji": "Avatar (emoji or letter)",
+    "avatarHint": "e.g. 🧒 or A",
+    "notes": "Notes about child"
+  },
+  "plan": {
+    "title": "Development Plans",
+    "weeks": "weeks",
+    "days": "days",
+    "week": "Week",
+    "day": "Day",
+    "completed": "completed",
+    "activePlan": "Active plan",
+    "viewDetails": "View details",
+    "noActivePlan": "You don't have any development plans yet. Create from template or custom!",
+    "createFromTemplate": "Create from template",
+    "useTemplate": "Use template",
+    "templateConfirm": "Plan will be created for the active child",
+    "customPlan": "Custom plan",
+    "titleLabel": "Plan title",
+    "descriptionLabel": "Description",
+    "selectCategories": "Select categories",
+    "markDayDone": "Mark day done",
+    "pause": "Pause",
+    "resume": "Resume",
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "completed": "Completed",
+      "paused": "Paused"
+    }
+  },
+  "reminder": {
+    "title": "Reminders",
+    "add": "Add reminder",
+    "none": "No reminders",
+    "global": "For all children",
+    "child": "Child",
+    "time": "Time",
+    "daysOfWeek": "Days of week",
+    "categories": "Exercise categories",
+    "customMessage": "Custom message",
+    "everyDay": "Every day",
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun"
+  },
+  "exercise": {
+    "title": "Exercises",
+    "duration": "Duration",
+    "repetitions": "Repetitions",
+    "difficulty": "Difficulty",
+    "category": "Category",
+    "videoInstruction": "Video instruction",
+    "steps": "Steps",
+    "benefit": "Benefit",
+    "logExercise": "Log exercise",
+    "rating": "Performance rating",
+    "completed": "Completed",
+    "allCategories": "All categories",
+    "allDifficulties": "All difficulties",
+    "allAgeGroups": "All age groups"
+  },
+  "program": {
+    "title": "Programs",
+    "exercises": "Exercises in program",
+    "startProgram": "Start program"
+  },
+  "progress": {
+    "title": "Progress",
+    "weeklyReport": "Weekly report",
+    "byCategory": "By category",
+    "activityCalendar": "Activity calendar",
+    "totalExercises": "Total exercises",
+    "totalTime": "Total time",
+    "streak": "Day streak",
+    "thisWeek": "This week"
+  },
+  "checklist": {
+    "title": "Development checklists",
+    "achieved": "Achieved",
+    "notAchieved": "Not achieved",
+    "markAchieved": "Mark as achieved",
+    "warning": "Possible developmental delay — we recommend consulting a specialist",
+    "disclaimer": "Checklists are an informative tool and do not replace consultation with a specialist"
+  },
+  "article": {
+    "title": "Articles for parents",
+    "readMore": "Read more",
+    "search": "Search articles"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "badges": "Badges",
+    "stickers": "Stickers",
+    "level": "Level",
+    "earnedBadges": "Earned badges",
+    "earnedStickers": "Earned stickers"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Interface language",
+    "reminderTime": "Reminder time",
+    "remindersEnabled": "Reminders enabled",
+    "save": "Save"
+  },
+  "categories": {
+    "motor": "Motor skills",
+    "coordination": "Coordination & balance",
+    "neuro": "Neuro-gymnastics",
+    "sensory": "Sensory development",
+    "speech": "Speech & communication",
+    "cognitive": "Cognitive development",
+    "social": "Social-emotional",
+    "massage": "Massage & tactile"
+  },
+  "ageGroups": {
+    "0-6m": "0-6 months",
+    "6-12m": "6-12 months",
+    "1-2y": "1-2 years",
+    "2-3y": "2-3 years",
+    "3-4y": "3-4 years",
+    "4-5y": "4-5 years",
+    "5-6y": "5-6 years",
+    "6-7y": "6-7 years",
+    "7-8y": "7-8 years"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "loading": "Loading...",
+    "noData": "No data",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close"
+  }
+}

@@ -1,0 +1,50 @@
+services:
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "8081:80"
+    volumes:
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+      - ./backend:/var/www/backend
+      - ./frontend/dist:/var/www/frontend/dist
+    depends_on:
+      - php
+    networks:
+      - kids-trainer
+    restart: unless-stopped
+
+  php:
+    build:
+      context: ./docker/php
+    volumes:
+      - ./backend:/var/www/backend
+    depends_on:
+      - postgres
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_DATABASE: kids_trainer
+      DB_USERNAME: postgres
+      DB_PASSWORD: secret
+    networks:
+      - kids-trainer
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: kids_trainer
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secret
+    volumes:
+      - pgdata_prod:/var/lib/postgresql/data
+    networks:
+      - kids-trainer
+    restart: unless-stopped
+
+volumes:
+  pgdata_prod:
+
+networks:
+  kids-trainer:
+    driver: bridge
